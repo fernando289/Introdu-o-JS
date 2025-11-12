@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 3</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Links para os exercícios: </h1>
+    <div class="link">
+    <ul>
+        <li><a href="exercicio1.html">Exercício 1</a></li>
+        <li><a href="exercicio2.html">Exercício 2</a></li>
+        <li><a href="exercicio3.html">Exercício 3</a></li>
+        <li><a href="exercicio4.html">Exercício 4</a></li>
+        <li><a href="exercicio5.html">Exercício 5</a></li>
+        <li><a href="exercicio6.html">Exercício 6</a></li>
+        <li><a href="exercicio7.html">Exercício 7</a></li>
+        <li><a href="exercicio8.html">Exercício 8</a></li>
+        <li><a href="exercicio9.html">Exercício 9</a></li>
+        <li><a href="exercicio10.html">Exercício 10</a></li>
+    </ul>
+    </div>
+    <h3>Exercício 3: Verificação de Par ou Ímpar</h3>
+    <script>
+        let numero = Number(prompt("Digite um número:"));
+
+        if (numero % 2 === 0) {
+            document.body.innerHTML += `<p>O número ${numero} é par.</p>`;
+        } else {
+            document.body.innerHTML += `<p>O número ${numero} é ímpar.</p>`;
+        }
+</script>
+</body>
+</html>

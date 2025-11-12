@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercício 6</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Links para os exercícios: </h1>
+    <div class="link">
+    <ul>
+        <li><a href="exercicio1.html">Exercício 1</a></li>
+        <li><a href="exercicio2.html">Exercício 2</a></li>
+        <li><a href="exercicio3.html">Exercício 3</a></li>
+        <li><a href="exercicio4.html">Exercício 4</a></li>
+        <li><a href="exercicio5.html">Exercício 5</a></li>
+        <li><a href="exercicio6.html">Exercício 6</a></li>
+        <li><a href="exercicio7.html">Exercício 7</a></li>
+        <li><a href="exercicio8.html">Exercício 8</a></li>
+        <li><a href="exercicio9.html">Exercício 9</a></li>
+        <li><a href="exercicio10.html">Exercício 10</a></li>
+    </ul>
+    </div>
+    <h2>Exercício 6: Média das Notas</h2>
+    <script>
+        let nota1 = Number(prompt("Digite a primeira nota:"));
+        let nota2 = Number(prompt("Digite a segunda nota:"));
+        let nota3 = Number(prompt("Digite a terceira nota:"));
+        let média = (nota1 + nota2 + nota3) / 3;
+
+        document.body.innerHTML += `<p>A média das notas é ${média.toFixed(2)}.</p>`;
+    </script>
+</body>
+</html> 
